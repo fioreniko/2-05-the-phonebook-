@@ -1,0 +1,40 @@
+{
+  "persons": [
+    {
+      "name": "Arto Hellas",
+      "number": "123456",
+      "id": "1"
+    },
+    {
+      "name": "Ada Lovelace",
+      "number": "39-44-5323523",
+      "id": "2"
+    },
+    {
+      "name": "Mary Poppendieck",
+      "number": "39-23-6423122",
+      "id": "4"
+    },
+    {
+      "name": "miko",
+      "number": "888",
+      "id": "ZqSB41c97xE"
+    },
+    {
+      "name": "luca",
+      "number": "11111",
+      "id": "opCTwkY8a-I"
+    },
+    {
+      "name": "pippo",
+      "number": "11111",
+      "id": "9wLSwc2cM1g"
+    },
+    {
+      "name": "pluto",
+      "number": "15678",
+      "id": "qk5n0O7Ej9U"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
